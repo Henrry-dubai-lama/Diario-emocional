@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico | Diário Emocional</title>
+</head>
+<body>
+    <header>
+        <h1>Histórico de Emoções</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Meus Registros</h2>
+
+            <label for="filtroData">Filtrar por Data:</label>
+            <input type="date" id="filtroData" name="filtroData">
+
+            <label for="filtroEmocao">Filtrar por Emoção:</label>
+            <select id="filtroEmocao" name="filtroEmocao">
+                <option value="">Todas</option>
+                <option value="feliz">Feliz</option>
+                <option value="triste">Triste</option>
+                <option value="ansioso">Ansioso</option>
+                <option value="raiva">Raiva</option>
+                <option value="calmo">Calmo</option>
+                <option value="animado">Animado</option>
+                <option value="preocupado">Preocupado</option>
+                <option value="confuso">Confuso</option>
+                <option value="medo">Medo</option>
+            </select>
+            <button type="button" id="filtrarBtn">Filtrar</button>
+            
+            <div id="listaRegistros"><!-- Registros serão carregados pelo JavaScript --></div>
+        </section>
+    </main>
+</body>
+</html>

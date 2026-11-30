@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Diário | Diário Emocional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Meu Diário</h1>      
+          <p>Um espaço para compreender e expressar suas emoções</p>
+    </header>
+    <nav aria-label="Navegação principal">
+        <ul>
+            <li><a href="diario.html">Início</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+            <li><a href="historico.html">Histórico</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Bem-vindo ao seu Diário Emocional</h2>
+            <p>Como você está se sentindo hoje?</p>
+            
+            <form id="formEmocao">
+                <label for="data">Data:</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="emocao">Escolha sua emoção:</label>
+                <select id="emocao" name="emocao" required>
+                    <option value="">Selecione</option>
+                    <option value="feliz">Feliz</option>
+                    <option value="triste">Triste</option>
+                    <option value="ansioso">Ansioso</option>
+                    <option value="raiva">Raiva</option>
+                    <option value="calmo">Calmo</option>
+                    <option value="animado">Animado</option>
+                    <option value="preocupado">Preocupado</option>
+                    <option value="confuso">Confuso</option>
+                    <option value="medo">Medo</option>
+                </select>
+
+                <label for="intensidade">Intensidade da Emoção:</label>
+                <select name="intensidade" id="intensidade" required>
+                    <option value="">Selecione</option>
+                    <option value="1">1 - Muito Baixa</option>
+                    <option value="2">2 - Baixa</option>
+                    <option value="3">3 - Moderada</option>
+                    <option value="4">4 - Alta</option>
+                    <option value="5">5 - Muito Alta</option>
+                </select>
+
+                <label for="relato">Relato do dia:</label>
+                <textarea id="relato" name="relato" rows="6" maxlength="2000" placeholder="Escreva sobre seu dia..." required></textarea>
+                
+                <label for="observacoes">Observações do dia:</label>
+                <textarea id="observacoes" name="observacoes" rows="3" maxlength="1000" placeholder="Deseja adicionar alguma observação sobre seu dia?"></textarea>
+
+                <button type="submit">Salvar Registro</button>
+            </form>
+    </main>
+</body>
+</html>
