@@ -823,3 +823,68 @@ body:has(header) button:hover {
         width: 100%;
     }
 }
+
+/* ===== PÁGINA INICIAL ===== */
+
+.pagina-inicial {
+    text-align: center;
+}
+
+.pagina-inicial header {
+    margin-bottom: 30px;
+}
+
+.pagina-inicial main {
+    width: 100%;
+    max-width: 650px;
+}
+
+.pagina-inicial section {
+    padding: 55px 40px;
+    position: relative;
+}
+
+.pagina-inicial h2 {
+    margin-bottom: 18px;
+}
+
+.pagina-inicial section p {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.pagina-inicial .botoes-inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.pagina-inicial .botoes-inicio a {
+    text-decoration: none;
+}
+
+.pagina-inicial .botoes-inicio button {
+    min-width: 170px;
+}
+
+.pagina-inicial footer {
+    margin-top: 30px;
+    color: var(--texto-suave);
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    .pagina-inicial section {
+        padding: 35px 20px;
+    }
+
+    .pagina-inicial .botoes-inicio {
+        flex-direction: column;
+    }
+
+    .pagina-inicial .botoes-inicio button {
+        width: 100%;
+    }
+}
