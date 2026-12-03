@@ -1,0 +1,133 @@
+
+/* =================================
+   DIÁRIO EMOCIONAL — IDENTIDADE VISUAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f1eb;
+    color: #51483f;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+/* Área principal */
+
+main {
+    width: 100%;
+    max-width: 440px;
+}
+
+/* Cartão de cadastro */
+
+section {
+    background-color: #fffdf9;
+    padding: 45px 40px;
+    border: 1px solid #e9e1d7;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(85, 69, 53, 0.06);
+}
+
+/* Título */
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: normal;
+    text-align: center;
+    color: #625044;
+    margin-bottom: 35px;
+}
+
+/* Formulário */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #77695d;
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 13px 14px;
+    margin-bottom: 22px;
+    border: 1px solid #e4dcd2;
+    border-radius: 9px;
+    background-color: #faf8f4;
+    color: #51483f;
+    font-size: 14px;
+    outline: none;
+    transition: 0.25s;
+}
+
+input:focus {
+    border-color: #a58c76;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(165, 140, 118, 0.10);
+}
+
+/* Botão */
+
+button {
+    margin-top: 8px;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background-color: #806b59;
+    color: #fffdf9;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background-color: #695544;
+    transform: translateY(-1px);
+}
+
+/* Link para login */
+
+p {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #8a7d70;
+}
+
+a {
+    color: #806b59;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade */
+
+@media (max-width: 480px) {
+    section {
+        padding: 35px 25px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
