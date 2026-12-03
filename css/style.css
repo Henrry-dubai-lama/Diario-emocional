@@ -257,3 +257,139 @@ a:hover {
         right: 4%;
     }
 }
+
+/* =================================
+   DECORAÇÃO DO DIÁRIO
+================================= */
+
+main {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Folhas decorativas */
+
+.papel {
+    position: absolute;
+    background: #fffdf7;
+    border: 1px solid #e5ddcc;
+    border-radius: 5px;
+    box-shadow: 0 8px 22px rgba(65, 75, 63, 0.10);
+    z-index: -1;
+}
+
+.papel-um {
+    width: 190px;
+    height: 245px;
+    top: -35px;
+    left: -65px;
+    transform: rotate(-12deg);
+    background:
+        repeating-linear-gradient(
+            transparent 0px,
+            transparent 27px,
+            #e9e5da 28px
+        ),
+        #fffdf7;
+}
+
+.papel-dois {
+    width: 175px;
+    height: 225px;
+    bottom: -35px;
+    right: -55px;
+    transform: rotate(11deg);
+    background:
+        repeating-linear-gradient(
+            transparent 0px,
+            transparent 27px,
+            #e9e5da 28px
+        ),
+        #f9f6ed;
+}
+
+/* Pequenas ilustrações */
+
+.decor {
+    position: absolute;
+    z-index: 3;
+    pointer-events: none;
+    user-select: none;
+}
+
+.decor-folha {
+    top: -65px;
+    right: 25px;
+    color: #84977e;
+    font-size: 43px;
+    transform: rotate(18deg);
+}
+
+.decor-estrela {
+    top: 90px;
+    left: -65px;
+    color: #bd906f;
+    font-size: 35px;
+    transform: rotate(-15deg);
+}
+
+.decor-coracao {
+    top: 45%;
+    right: -65px;
+    color: #bd856d;
+    font-size: 39px;
+    transform: rotate(12deg);
+}
+
+.decor-ramo {
+    bottom: -50px;
+    left: 10px;
+    color: #82947c;
+    font-size: 55px;
+    transform: rotate(-25deg);
+}
+
+.decor-sorriso {
+    bottom: 70px;
+    left: -60px;
+    color: #b68b6b;
+    font-size: 29px;
+    background: #eee8d9;
+    padding: 8px 12px;
+    border-radius: 12px;
+    transform: rotate(-8deg);
+}
+
+.decor-brilho {
+    bottom: 35%;
+    right: -85px;
+    color: #a4ad91;
+    font-size: 32px;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+    .papel-um {
+        left: -15px;
+        width: 130px;
+        height: 180px;
+    }
+
+    .papel-dois {
+        right: -10px;
+        width: 120px;
+        height: 170px;
+    }
+
+    .decor-estrela,
+    .decor-coracao,
+    .decor-sorriso {
+        display: none;
+    }
+
+    .decor-folha {
+        right: 5px;
+        top: -45px;
+    }
+}
