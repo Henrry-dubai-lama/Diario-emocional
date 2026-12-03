@@ -19,6 +19,25 @@
                 Suas informações pessoais
             </p>
 
+            <div class="foto-perfil">
+                <img id="fotoPreview" alt="Foto de perfil">
+
+                <div id="fotoPlaceholder">
+                    +
+                </div>
+
+                <input
+                    type="file"
+                    id="fotoInput"
+                    accept="image/*"
+                    hidden
+                >
+
+                <label for="fotoInput" class="botao-foto">
+                    Alterar foto
+                </label>
+            </div>
+
             <div class="informacoes-perfil">
                 <h2>Informações da conta</h2>
 
@@ -40,5 +59,6 @@
         </section>
     </main>
 
+    <script src="../js/perfil.js"></script>
 </body>
 </html>
