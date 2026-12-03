@@ -393,3 +393,216 @@ main {
         top: -45px;
     }
 }
+
+/* =====================================
+   PÁGINA PRINCIPAL — MEU DIÁRIO
+===================================== */
+
+/* Organização geral */
+
+body:has(header) {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 55px 20px;
+    gap: 22px;
+}
+
+/* Cabeçalho */
+
+header {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--azul);
+    font-size: 43px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: var(--texto-suave);
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Navegação */
+
+nav {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 10px 21px;
+    border-radius: 30px;
+
+    background: rgba(255, 253, 247, 0.85);
+    border: 1px solid var(--borda);
+
+    color: var(--azul);
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+nav a:hover {
+    background: var(--azul);
+    color: white;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Área principal */
+
+body:has(header) main {
+    width: 100%;
+    max-width: 760px;
+    margin: 12px auto 35px;
+}
+
+/* Folha do diário */
+
+body:has(header) main section {
+    width: 100%;
+    padding: 45px 48px;
+
+    background: rgba(255, 253, 247, 0.96);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px var(--sombra);
+}
+
+/* Retira o detalhe específico do cadastro */
+
+body:has(header) main section::before {
+    content: "✿  SEU ESPAÇO DE ACOLHIMENTO";
+    margin-bottom: 22px;
+}
+
+/* Título da seção */
+
+body:has(header) main h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: var(--azul);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+body:has(header) main section > p {
+    margin: 0 0 30px;
+    font-size: 14px;
+    text-align: center;
+    color: var(--texto-suave);
+}
+
+/* Formulário */
+
+body:has(header) form {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 0;
+}
+
+/* Campos de seleção */
+
+body:has(header) select,
+body:has(header) textarea {
+    width: 100%;
+    padding: 14px 15px;
+    margin-bottom: 23px;
+
+    border: 1px solid var(--borda);
+    border-radius: 11px;
+
+    background: #f8f7f0;
+    color: var(--texto);
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+
+    transition: 0.25s;
+}
+
+body:has(header) select:focus,
+body:has(header) textarea:focus {
+    background: white;
+    border-color: var(--verde-escuro);
+    box-shadow: 0 0 0 4px rgba(168, 181, 160, 0.18);
+}
+
+/* Área de escrita */
+
+body:has(header) textarea {
+    resize: vertical;
+    line-height: 1.8;
+    min-height: 125px;
+}
+
+body:has(header) textarea::placeholder {
+    color: #aaa99e;
+}
+
+/* Botão de salvar */
+
+body:has(header) button {
+    margin-top: 8px;
+    padding: 16px;
+    background: var(--verde-escuro);
+}
+
+body:has(header) button:hover {
+    background: var(--azul);
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+    body:has(header) {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    body:has(header) main section {
+        padding: 32px 23px;
+    }
+
+    body:has(header) main h2 {
+        font-size: 23px;
+    }
+
+    nav ul {
+        gap: 7px;
+    }
+
+    nav a {
+        padding: 9px 14px;
+        font-size: 12px;
+    }
+}
