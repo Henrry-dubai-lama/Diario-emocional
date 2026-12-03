@@ -1,23 +1,44 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Perfil | Diário Emocional</title>
-    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
+
+<body class="pagina-perfil">
+
     <main>
         <section>
             <h1>Meu Perfil</h1>
-            <h2>Informações da conta</h2>
-            <p>Nome: <span id="nomeUsuario"></span></p>
 
-            <p>Email: <span id="emailUsuario"></span></p>
+            <p class="subtitulo-perfil">
+                Suas informações pessoais
+            </p>
 
-            <button type="button" id="SairBtn">Sair da conta</button>
+            <div class="informacoes-perfil">
+                <h2>Informações da conta</h2>
+
+                <p>
+                    <strong>Nome:</strong>
+                    <span id="nomeUsuario"></span>
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <span id="emailUsuario"></span>
+                </p>
+            </div>
+
+            <button type="button" id="SairBtn">
+                Sair da conta
+            </button>
 
         </section>
-    </main>  
+    </main>
+
 </body>
 </html>
