@@ -1027,3 +1027,49 @@ body:has(header) button:hover {
         padding: 20px;
     }
 }
+
+/* ===== FOTO DE PERFIL ===== */
+
+.pagina-perfil .foto-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 25px 0 30px;
+}
+
+.pagina-perfil #fotoPreview,
+.pagina-perfil #fotoPlaceholder {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: 4px solid var(--verde);
+}
+
+.pagina-perfil #fotoPreview {
+    display: none;
+    object-fit: cover;
+}
+
+.pagina-perfil #fotoPlaceholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--azul-claro);
+    color: var(--verde-escuro);
+    font-size: 45px;
+}
+
+.pagina-perfil .botao-foto {
+    margin-top: 14px;
+    padding: 9px 20px;
+    background: var(--verde-escuro);
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.pagina-perfil .botao-foto:hover {
+    filter: brightness(0.9);
+}
