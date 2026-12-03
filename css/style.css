@@ -606,3 +606,220 @@ body:has(header) button:hover {
         font-size: 12px;
     }
 }
+
+/* =====================================
+   HISTÓRICO DE EMOÇÕES
+===================================== */
+
+.pagina-historico {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+    padding: 55px 20px;
+}
+
+/* Cabeçalho */
+
+.pagina-historico header {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+}
+
+.pagina-historico header h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--azul);
+    font-size: 39px;
+    margin-bottom: 10px;
+}
+
+/* Decoração do título */
+
+.pagina-historico header h1::before {
+    content: "✿ ";
+    color: var(--verde-escuro);
+    font-size: 25px;
+}
+
+/* Área principal */
+
+.pagina-historico main {
+    width: 100%;
+    max-width: 850px;
+}
+
+/* Cartão principal */
+
+.pagina-historico section {
+    width: 100%;
+    padding: 42px;
+
+    background: rgba(255, 253, 247, 0.96);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px var(--sombra);
+}
+
+/* Etiqueta decorativa */
+
+.pagina-historico section::before {
+    content: "✦  MEMÓRIAS E SENTIMENTOS";
+    display: block;
+
+    color: var(--verde-escuro);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+/* Subtítulo */
+
+.pagina-historico h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: var(--azul);
+    font-weight: 600;
+
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Filtros */
+
+.pagina-historico label {
+    display: block;
+    color: #69766b;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.pagina-historico input,
+.pagina-historico select {
+    display: block;
+    width: 100%;
+    padding: 14px 15px;
+
+    margin-bottom: 22px;
+
+    background: #f8f7f0;
+    border: 1px solid var(--borda);
+    border-radius: 11px;
+
+    color: var(--texto);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+
+    outline: none;
+    transition: 0.25s;
+}
+
+.pagina-historico input:focus,
+.pagina-historico select:focus {
+    background: white;
+    border-color: var(--verde-escuro);
+
+    box-shadow: 0 0 0 4px rgba(168, 181, 160, 0.18);
+}
+
+/* Botão de filtro */
+
+.pagina-historico button {
+    padding: 13px 27px;
+    margin: 0 0 30px;
+
+    background: var(--verde-escuro);
+    color: white;
+
+    border: none;
+    border-radius: 11px;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.pagina-historico button:hover {
+    background: var(--azul);
+    transform: translateY(-2px);
+}
+
+/* Lista de registros */
+
+.pagina-historico #listaRegistros {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    border-top: 1px solid var(--borda);
+    padding-top: 25px;
+}
+
+/* Cartões dos registros */
+
+.pagina-historico #listaRegistros article,
+.pagina-historico #listaRegistros .registro {
+    background: #f8f7f0;
+    border: 1px solid var(--borda);
+    border-left: 4px solid var(--verde);
+    border-radius: 12px;
+
+    padding: 22px;
+    transition: 0.25s;
+}
+
+.pagina-historico #listaRegistros article:hover,
+.pagina-historico #listaRegistros .registro:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px var(--sombra);
+}
+
+/* Textos dos registros */
+
+.pagina-historico #listaRegistros h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--azul);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.pagina-historico #listaRegistros p {
+    color: #777c70;
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: left;
+    margin: 8px 0;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+    .pagina-historico {
+        padding: 35px 15px;
+    }
+
+    .pagina-historico header h1 {
+        font-size: 31px;
+    }
+
+    .pagina-historico section {
+        padding: 30px 22px;
+    }
+
+    .pagina-historico h2 {
+        font-size: 24px;
+    }
+
+    .pagina-historico button {
+        width: 100%;
+    }
+}
